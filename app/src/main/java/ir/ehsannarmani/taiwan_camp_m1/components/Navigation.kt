@@ -30,7 +30,7 @@ fun Navigation(modifier: Modifier) {
         modifier = modifier,
         navController = navController,
 //        startDestination = Routes.Home.route
-        startDestination = Routes.Ticketing.route
+        startDestination = Routes.Artists.route
     ){
         composable(Routes.Home.route){
             HomePage()
