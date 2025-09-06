@@ -8,6 +8,7 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
@@ -45,7 +46,7 @@ val lightBackground = Color(0xff333333)
 @Composable
 fun ExplorePage(modifier: Modifier = Modifier) {
     val nav = LocalNav.current
-    Column {
+    Column(modifier=Modifier.padding(bottom = 24.dp)) {
         Column(modifier=Modifier.padding(top = 16.dp, start = 22.dp)) {
             Text(
                 text = "Explore",
@@ -56,8 +57,8 @@ fun ExplorePage(modifier: Modifier = Modifier) {
             Spacer(Modifier.height(12.dp))
             HorizontalDivider()
         }
-        Spacer(Modifier.height(22.dp))
-        Column(modifier=Modifier.padding(horizontal = 22.dp)) {
+        Spacer(Modifier.height(12.dp))
+        Column(modifier=Modifier.padding(horizontal = 22.dp).fillMaxSize(), verticalArrangement = Arrangement.Center) {
             Row(
                 modifier=Modifier.fillMaxWidth(),
                 verticalAlignment = Alignment.CenterVertically,
@@ -99,7 +100,7 @@ fun ExplorePage(modifier: Modifier = Modifier) {
                 Row(modifier=Modifier.fillMaxWidth().padding(horizontal = 22.dp, vertical = 22.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(22.dp)) {
                     Column(horizontalAlignment = Alignment.CenterHorizontally) {
                         Text("10", fontSize = 24.sp, fontWeight = FontWeight.Bold)
-                        Text("OCT", fontFamily = playfair)
+                        Text("OCT", fontFamily = optima)
                     }
                     Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                         Text(

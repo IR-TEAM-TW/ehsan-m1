@@ -81,8 +81,8 @@ fun HomePage() {
             description.complete(4000)
         }
     }
-    Box(Modifier.fillMaxSize(), contentAlignment = Alignment.TopCenter){
-        Column(horizontalAlignment = Alignment.CenterHorizontally) {
+    Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center){
+        Column(modifier = Modifier.padding(bottom = 48.dp), horizontalAlignment = Alignment.CenterHorizontally) {
             Spacer(Modifier.height(22.dp))
             Image(
                 painter = painterResource(R.drawable.logo),
